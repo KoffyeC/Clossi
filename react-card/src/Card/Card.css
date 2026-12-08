@@ -1,0 +1,35 @@
+/* This is an external stylesheet in CS,S meaning using a seperate stylesheet linked to the HTML document. */
+
+.container
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button
+{
+    padding: 8px;
+    font-size: 18px;
+    font-size: clamp(8px, 2vw, 26px);
+    border-style: none;
+}
+
+.clothing-card-container
+{
+    text-align: center;
+
+    /* 
+     * Margin auto tells an element to take up the entire space on both sides, pushing it to the center.
+     * Margin left tells the element to take up as much space on the left, pushing the element far to the right. 
+     * Margin right tells the element to take up as much space on the right, pushing the element far to the left. 
+     */
+    margin: 10px 0 10px 0;
+}
+
+.clothing-image
+{
+    max-width: 80%;
+    object-fit: contain;
+    object-position: center;
+}
